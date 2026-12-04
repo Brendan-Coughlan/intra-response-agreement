@@ -13,8 +13,8 @@ from event_positions import add_event_positions
 
 ROOT = Path(__file__).resolve().parent.parent
 
-INPUT = ROOT / "data/aime_questions.jsonl"
-OUTPUT = ROOT / "experiments/aime_medium_results.jsonl"
+INPUT = ROOT / "data/aime_final_questions.jsonl"
+OUTPUT = ROOT / "experiments/aime_medium_final_results.jsonl"
 
 
 def load_questions():
