@@ -36,7 +36,9 @@ def extract_final_answer(response):
         r"\bthe\s+answer\s+is\s*\**\s*(\d+)(?![\d.,/])",
 
         # Entire response is an integer
-        r"^\s*(\d+)\s*$"
+        r"^\s*(\d+)\s*$",
+
+        r"\\boxed\s*\{\s*[A-Za-z]\s*\\equiv\s*(\d{1,3})\s*\\pmod\s*\{\s*1000\s*\}\s*\}"
     ]
 
     for pattern in patterns:

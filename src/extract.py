@@ -64,6 +64,14 @@ def parse_events(content):
         event.setdefault("invalidated_method_id", None)
         event.setdefault("segment_id", None)
 
+    events.sort(
+        key=lambda event: (
+            event["segment_id"]
+            if type(event.get("segment_id")) is int
+            else float("inf")
+        )
+    )
+
     return events
 
 

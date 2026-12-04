@@ -75,12 +75,12 @@ def add_event_positions(
                 # Backward compatibility.
                 event["quote_matched"] = True
 
-                if reasoning_tokens is not None:
-                    event["estimated_token_position"] = (
-                        round(
-                            fraction * reasoning_tokens
-                        )
+                if reasoning_tokens is not None and reasoning_tokens > 0:
+                    event["estimated_token_position"] = round(
+                        fraction * reasoning_tokens
                     )
+                else:
+                    event["estimated_token_position"] = None
 
                 previous_segment_id = segment_id
 

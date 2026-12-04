@@ -11,3 +11,11 @@ Clearly identify your final answer at the end using:
 FINAL ANSWER: <answer>
 
 Do not omit relevant mathematical reasoning.
+
+Your final line must be exactly:
+
+FINAL ANSWER: <integer>
+
+Replace <integer> with a single integer between
+0 and 999. Do not use LaTeX, equations, Markdown,
+or additional text on this final line.

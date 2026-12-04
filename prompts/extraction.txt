@@ -111,3 +111,39 @@ Use lowercase event types.
 Use null for fields that are not applicable.
 
 If no relevant events are identified, return an empty JSON array.
+
+FINAL VALIDATION RULES:
+
+- Discovery, confirmation, contradiction, and
+  verification events must have a candidate_answer
+  that is an integer between 0 and 999.
+
+- Do not extract intermediate calculations as
+  candidate answers.
+
+- A verification must reference a previously
+  established, active derivation through its
+  parent_method_id.
+
+- The verification must support the same candidate
+  answer as its parent derivation.
+
+- Do not extract verification events before the
+  candidate answer has been established.
+
+- Proposed checks, intentions to verify, and
+  assertions that something should be checked
+  are not completed verifications.
+
+- A calculation used to initially derive an answer
+  is not also a verification of that answer.
+
+- If the reasoning abandons an earlier candidate
+  because its assumptions or interpretation were
+  invalid, extract a retraction.
+
+- Return events in ascending segment_id order.
+
+- Before returning the JSON array, review all
+  candidate answers, method IDs, parent method IDs,
+  and segment IDs for consistency.
