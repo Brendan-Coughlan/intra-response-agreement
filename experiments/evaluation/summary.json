@@ -1,0 +1,126 @@
+{
+    "solver": {
+        "total_questions": 50,
+        "correct_answers": 38,
+        "incorrect_answers": 9,
+        "unanswered_questions": 3,
+        "completed_generations": 47,
+        "truncated_generations": 2,
+        "generation_errors": 1,
+        "overall_accuracy": 0.76,
+        "completed_accuracy": 0.8085106382978723,
+        "completion_rate": 0.94,
+        "answer_parsing_rate": 0.94,
+        "completed_answer_parsing_rate": 1.0,
+        "finish_reason_counts": {
+            "stop": 47,
+            "length": 2,
+            "error": 1
+        }
+    },
+    "extraction": {
+        "total_events": 91,
+        "event_counts": {
+            "discovery": 47,
+            "verification": 26,
+            "repetition": 12,
+            "contradiction": 5,
+            "retraction": 1
+        },
+        "applied_event_counts": {
+            "discovery": 46,
+            "verification": 24,
+            "contradiction": 4,
+            "retraction": 1
+        },
+        "applied_events": 75,
+        "rejected_events": 4,
+        "rejection_reasons": {
+            "Missing active parent method": 2,
+            "Invalid candidate answer": 1,
+            "No new competing candidate": 1
+        },
+        "segment_match_rate": 1.0,
+        "structural_validation_rate": 0.9560439560439561,
+        "average_events_per_response": 1.82,
+        "accepted_evidence_events": 74,
+        "score_coverage": 0.9,
+        "scored_responses": 45,
+        "average_active_derivations": 1.0666666666666667
+    },
+    "agreement": {
+        "raw_agreement": {
+            "sample_size": 45,
+            "correct_count": 38,
+            "incorrect_count": 7,
+            "mean": 0.9666666666666667,
+            "mean_correct": 0.9605263157894737,
+            "mean_incorrect": 1.0,
+            "median_correct": 1.0,
+            "median_incorrect": 1.0,
+            "std_correct": 0.13663815636654694,
+            "std_incorrect": 0.0,
+            "unique_scores": 2,
+            "roc_auc": 0.4605263157894737,
+            "spearman_correlation": -0.11470786693528089,
+            "spearman_p_value": 0.45306669986167325
+        },
+        "strict_agreement": {
+            "sample_size": 45,
+            "correct_count": 38,
+            "incorrect_count": 7,
+            "mean": 0.6555555555555557,
+            "mean_correct": 0.6535087719298247,
+            "mean_incorrect": 0.6666666666666666,
+            "median_correct": 0.6666666666666666,
+            "median_incorrect": 0.6666666666666666,
+            "std_correct": 0.04554605212218231,
+            "std_incorrect": 0.0,
+            "unique_scores": 2,
+            "roc_auc": 0.4605263157894737,
+            "spearman_correlation": -0.11470786693528089,
+            "spearman_p_value": 0.45306669986167325
+        },
+        "weighted_agreement": {
+            "sample_size": 45,
+            "correct_count": 38,
+            "incorrect_count": 7,
+            "mean": 0.6777777777777778,
+            "mean_correct": 0.6785714285714287,
+            "mean_incorrect": 0.673469387755102,
+            "median_correct": 0.6666666666666666,
+            "median_incorrect": 0.6666666666666666,
+            "std_correct": 0.06044968460174198,
+            "std_incorrect": 0.01799830823853465,
+            "unique_scores": 4,
+            "roc_auc": 0.6259398496240602,
+            "spearman_correlation": 0.17491290617193278,
+            "spearman_p_value": 0.25046562784646675
+        }
+    },
+    "computation": {
+        "solver": {
+            "total_tokens": 267221,
+            "mean_tokens": 5344.42,
+            "mean_latency_seconds": 39.82715117601678,
+            "total_latency_seconds": 1991.357558800839,
+            "total_cost": 0.09974693000000003,
+            "mean_cost": 0.0019949386000000006
+        },
+        "extractor": {
+            "total_tokens": 381559,
+            "mean_tokens": 7631.18,
+            "mean_latency_seconds": 6.775977326002903,
+            "total_latency_seconds": 338.79886630014516,
+            "total_cost": 0.034009174999999996,
+            "mean_cost": 0.0006801835
+        },
+        "combined_cost": 0.13375610500000001,
+        "reasoning": {
+            "mean_characters": 14205.92,
+            "mean_reasoning_tokens": 5016.047619047619,
+            "reasoning_token_metadata_coverage": 0.84,
+            "median_first_discovery_fraction": 0.9137300308676609
+        }
+    }
+}
